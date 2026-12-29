@@ -2,8 +2,8 @@
 
 [打开导航首页](https://bingyansong60-cmyk.github.io/site-hub/)
 
-- [作品集 · 完整版](https://bingyansong60-cmyk.github.io/songbingyan-portfolio/)
-- [作品集 · 精选版](https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/)
+- [作品集 · 原版](https://bingyansong60-cmyk.github.io/songbingyan-portfolio/)
+- [作品集 · 复制版](https://bingyansong60-cmyk.github.io/songbingyan-portfolio-copy/)
 - [作品集 · 2026 V1](https://bingyansong60-cmyk.github.io/portfolio-2026-v1/)
 - [Figma 字体库](https://bingyansong60-cmyk.github.io/font-library/)
 - [UI 设计资料库](https://bingyansong60-cmyk.github.io/ui-design-resource-library/)
